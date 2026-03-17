@@ -1,0 +1,23 @@
+{
+  "source": {
+    "facebookPage": "https://www.facebook.com/bistrogdanska",
+    "googleMapsLink": "https://maps.app.goo.gl/xctJktqMWCTrjk6L7",
+    "notes": "The provided Google Maps shortlink currently opens 'Restauracja Dzikowisko' (Bydgoszcz)."
+  },
+  "brand": {
+    "name": "Bistro gdanska",
+    "facebookNameShown": "Dzikowisko"
+  },
+  "contact": {
+    "address": "Fredry 1a, Bydgoszcz, Poland, 85-057",
+    "phone": "+48 570 016 657",
+    "email": "kontakt@dzikowisko.com"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/bistrogdanska"
+  },
+  "socialProof": {
+    "facebookRecommendRate": "94%",
+    "facebookReviewsCount": 277
+  }
+}

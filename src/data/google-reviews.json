@@ -1,0 +1,60 @@
+{
+  "source": {
+    "mapsPlaceUrl": "https://www.google.com/maps/place/Restauracja+Dzikowisko/@53.1296413,17.9554683,32870m/data=!3m1!1e3!4m8!3m7!1s0x4703133bd8bd074f:0x9ca4b91fa4480a01!8m2!3d53.1325705!4d17.9950698!9m1!1b1!16s%2Fg%2F11y1kjk12c",
+    "extractedAt": "2026-03-17T11:38:37+08:00"
+  },
+  "overall": {
+    "ratingLabel": "5 stars",
+    "totalReviews": null
+  },
+  "reviews": [
+    {
+      "reviewId": "Ci9DQUlRQUNvZENodHljRjlvT25OTWNHeGhNRGRMWlhsNlNXSlBiSFppUWxkdFJuYxAB",
+      "starsLabel": "5 stars",
+      "timeLabel": "4 months ago",
+      "text": "Absolutely excellent. I had the deer tartare and the wild boar. The menu is in Polish, but the waiter will get you through. The restaurant is close to the central station.",
+      "photos": [
+        {
+          "ariaLabel": "Photo of Peter Brown",
+          "src": "https://lh3.googleusercontent.com/a/ACg8ocJRjbWgWz3EcPq0E8h_xJzTIrUx6awpWWcU4CzU7zuLUv1YXQ=w27-h27-p-rp-mo-ba3-br100"
+        }
+      ]
+    },
+    {
+      "reviewId": "ChZDSUhNMG9nS0VJQ0FnSURGaHE2b1lREAE",
+      "starsLabel": "4 stars",
+      "timeLabel": "2 years ago",
+      "text": "It's is definitely a place to visit at least once, niche cusine, however... Even after Rewolucje it still has room for improvement - stained, unironed table cloths, cutery just put in a box for customers to fight over - we had one spoon …",
+      "photos": [
+        {
+          "ariaLabel": "Photo of Marta Harrison",
+          "src": "https://lh3.googleusercontent.com/a/ACg8ocIRUNGonIZmIn21Jjatx4S3n6Z4PGaJc_Mv2SAuVtbVkZLwDA=w27-h27-p-rp-mo-ba6-br100"
+        }
+      ]
+    },
+    {
+      "reviewId": "ChZDSUhNMG9nS0VNck82ZkhtcVpmU0NREAE",
+      "starsLabel": "5 stars",
+      "timeLabel": "10 months ago",
+      "text": "Please recommend by a friend. We came all the way from London to try famous game. Friendly atmosphere and delicious honest food. We're taken care of by nice and considered waiter Bartosz. Thank you",
+      "photos": [
+        {
+          "ariaLabel": "Photo of Anita K",
+          "src": "https://lh3.googleusercontent.com/a/ACg8ocJ4l8Mc9EQZBO7nWErJJVRfn9fb-AZL_dF_aSi4aC88kPNzmQ=w27-h27-p-rp-mo-br100"
+        }
+      ]
+    },
+    {
+      "reviewId": "ChZDSUhNMG9nS0VJQ0FnSUMxb2ZXbkN3EAE",
+      "starsLabel": "5 stars",
+      "timeLabel": "2 years ago",
+      "text": "Good food and wine, friendly atmosphere, nice service, well located. What could you expect more? I did like le Bistro Gusto and so a new brand Dzikowisko. Thanks!",
+      "photos": [
+        {
+          "ariaLabel": "Photo of Bartosz Micianiec",
+          "src": "https://lh3.googleusercontent.com/a-/ALV-UjXTkB_jYw738BX1urVgU5WiQZ3q8m1okahETUP0RGX4FHSXsR0v=w27-h27-p-rp-mo-ba3-br100"
+        }
+      ]
+    }
+  ]
+}
