@@ -212,7 +212,7 @@ export default function Home({ targetSection }: HomeProps) {
                   <p className="text-sm tracking-[0.18em] uppercase text-foreground/70">
                     Restauracja Dzikowisko
                   </p>
-                  <p className="text-[13px] text-foreground/80">Closed · Opens 1 PM</p>
+                  <p className="text-[13px] text-foreground/80">Bydgoszcz, Poland</p>
                 </div>
               </Link>
 
@@ -314,30 +314,30 @@ export default function Home({ targetSection }: HomeProps) {
                 </div>
 
                 <div className="mt-10 grid gap-3 sm:grid-cols-3">
-                  <Card className="bg-background/10 border-primary-foreground/15 text-primary-foreground p-4">
-                    <div className="flex items-start gap-3">
-                      <MapPin className="mt-0.5 h-4 w-4 text-[var(--accent)]" />
-                      <div className="min-h-[3rem]">
+                  <Card className="bg-background/10 border-primary-foreground/15 text-primary-foreground p-4 flex flex-col">
+                    <div className="flex items-start gap-3 flex-1">
+                      <MapPin className="mt-0.5 h-4 w-4 text-[var(--accent)] flex-shrink-0" />
+                      <div className="min-h-[3rem] flex-1">
                         <p className="text-xs uppercase tracking-[0.2em] text-primary-foreground/70">Address</p>
-                        <p className="text-sm mt-1 leading-snug">{fb.contact.address}</p>
+                        <p className="text-sm mt-1 leading-snug break-words">{fb.contact.address}</p>
                       </div>
                     </div>
                   </Card>
-                  <Card className="bg-background/10 border-primary-foreground/15 text-primary-foreground p-4">
-                    <div className="flex items-start gap-3">
-                      <Phone className="mt-0.5 h-4 w-4 text-[var(--accent)]" />
-                      <div className="min-h-[3rem]">
+                  <Card className="bg-background/10 border-primary-foreground/15 text-primary-foreground p-4 flex flex-col">
+                    <div className="flex items-start gap-3 flex-1">
+                      <Phone className="mt-0.5 h-4 w-4 text-[var(--accent)] flex-shrink-0" />
+                      <div className="min-h-[3rem] flex-1">
                         <p className="text-xs uppercase tracking-[0.2em] text-primary-foreground/70">Phone</p>
-                        <p className="text-sm mt-1">{fb.contact.phone}</p>
+                        <p className="text-sm mt-1 break-words">{fb.contact.phone}</p>
                       </div>
                     </div>
                   </Card>
-                  <Card className="bg-background/10 border-primary-foreground/15 text-primary-foreground p-4">
-                    <div className="flex items-start gap-3">
-                      <Mail className="mt-0.5 h-4 w-4 text-[var(--accent)]" />
-                      <div className="min-h-[3rem]">
+                  <Card className="bg-background/10 border-primary-foreground/15 text-primary-foreground p-4 flex flex-col">
+                    <div className="flex items-start gap-3 flex-1">
+                      <Mail className="mt-0.5 h-4 w-4 text-[var(--accent)] flex-shrink-0" />
+                      <div className="min-h-[3rem] flex-1">
                         <p className="text-xs uppercase tracking-[0.2em] text-primary-foreground/70">Email</p>
-                        <p className="text-sm mt-1">{fb.contact.email}</p>
+                        <p className="text-sm mt-1 break-all">{fb.contact.email}</p>
                       </div>
                     </div>
                   </Card>
@@ -782,6 +782,30 @@ export default function Home({ targetSection }: HomeProps) {
                     <div>
                       <p className="text-xs tracking-[0.24em] uppercase text-foreground/70">Email</p>
                       <p className="mt-1 text-sm text-foreground/80">{fb.contact.email}</p>
+                    </div>
+                  </div>
+                </div>
+
+                <Separator className="my-6" />
+
+                <div className="grid gap-4 text-sm text-foreground/80">
+                  <p className="text-xs tracking-[0.24em] uppercase text-foreground/70">Business Hours</p>
+                  <div className="grid gap-2">
+                    <div className="flex justify-between">
+                      <span>Monday:</span>
+                      <span className="text-foreground/60">Closed</span>
+                    </div>
+                    <div className="flex justify-between">
+                      <span>Tuesday - Thursday:</span>
+                      <span>13:00 - 20:00</span>
+                    </div>
+                    <div className="flex justify-between">
+                      <span>Friday - Saturday:</span>
+                      <span>13:00 - 22:00</span>
+                    </div>
+                    <div className="flex justify-between">
+                      <span>Sunday:</span>
+                      <span>12:00 - 19:00</span>
                     </div>
                   </div>
                 </div>
