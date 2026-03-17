@@ -210,9 +210,9 @@ export default function Home({ targetSection }: HomeProps) {
                 />
                 <div className="leading-tight">
                   <p className="text-sm tracking-[0.18em] uppercase text-foreground/70">
-                    Bistro gdanska
+                    Restauracja Dzikowisko
                   </p>
-                  <p className="text-[13px] text-foreground/80">Modern western bistro · Bydgoszcz</p>
+                  <p className="text-[13px] text-foreground/80">Closed · Opens 1 PM</p>
                 </div>
               </Link>
 
@@ -238,7 +238,7 @@ export default function Home({ targetSection }: HomeProps) {
                     </SheetTrigger>
                     <SheetContent side="right" className="w-[320px]">
                       <SheetHeader>
-                        <SheetTitle className="text-left">Bistro gdanska</SheetTitle>
+                        <SheetTitle className="text-left">Restauracja Dzikowisko</SheetTitle>
                       </SheetHeader>
                       <div className="mt-6 grid gap-2">
                         {nav.map((n) => (
@@ -297,9 +297,9 @@ export default function Home({ targetSection }: HomeProps) {
                 </h1>
 
                 <p className="mt-6 max-w-xl text-base sm:text-lg text-primary-foreground/85 leading-relaxed">
-                  Bistro gdanska pairs a clean, contemporary aesthetic with the comfort of warm service.
-                  Expect a focused menu, thoughtful wine, and an intimate table setting designed for
-                  long conversations.
+                  Restauracja Dzikowisko combines contemporary elegance with genuine hospitality.
+                  Experience our carefully curated menu, exceptional wines, and intimate atmosphere
+                  designed for memorable dining experiences.
                 </p>
 
                 <div className="mt-8 flex flex-wrap items-center gap-3">
@@ -317,7 +317,7 @@ export default function Home({ targetSection }: HomeProps) {
                   <Card className="bg-background/10 border-primary-foreground/15 text-primary-foreground p-4">
                     <div className="flex items-start gap-3">
                       <MapPin className="mt-0.5 h-4 w-4 text-[var(--accent)]" />
-                      <div>
+                      <div className="min-h-[3rem]">
                         <p className="text-xs uppercase tracking-[0.2em] text-primary-foreground/70">Address</p>
                         <p className="text-sm mt-1 leading-snug">{fb.contact.address}</p>
                       </div>
@@ -326,7 +326,7 @@ export default function Home({ targetSection }: HomeProps) {
                   <Card className="bg-background/10 border-primary-foreground/15 text-primary-foreground p-4">
                     <div className="flex items-start gap-3">
                       <Phone className="mt-0.5 h-4 w-4 text-[var(--accent)]" />
-                      <div>
+                      <div className="min-h-[3rem]">
                         <p className="text-xs uppercase tracking-[0.2em] text-primary-foreground/70">Phone</p>
                         <p className="text-sm mt-1">{fb.contact.phone}</p>
                       </div>
@@ -335,7 +335,7 @@ export default function Home({ targetSection }: HomeProps) {
                   <Card className="bg-background/10 border-primary-foreground/15 text-primary-foreground p-4">
                     <div className="flex items-start gap-3">
                       <Mail className="mt-0.5 h-4 w-4 text-[var(--accent)]" />
-                      <div>
+                      <div className="min-h-[3rem]">
                         <p className="text-xs uppercase tracking-[0.2em] text-primary-foreground/70">Email</p>
                         <p className="text-sm mt-1">{fb.contact.email}</p>
                       </div>
@@ -377,7 +377,7 @@ export default function Home({ targetSection }: HomeProps) {
                   </div>
                   <img
                     src={monogram}
-                    alt="Bistro gdanska"
+                    alt="Restauracja Dzikowisko"
                     className="h-12 w-12 rounded-full border border-primary-foreground/25"
                     loading="lazy"
                   />
@@ -735,26 +735,7 @@ export default function Home({ targetSection }: HomeProps) {
                 </div>
               </Card>
 
-              <Card className="p-6 bg-card/70">
-                <p className="text-xs tracking-[0.24em] uppercase text-foreground/70">What we integrate</p>
-                <h3 className="mt-2 text-2xl font-semibold">Structured sections across the site</h3>
-                <p className="mt-3 text-sm text-foreground/75 leading-relaxed">
-                  This website maps official information into clear, brand-consistent sections:
-                </p>
-                <ul className="mt-5 space-y-3 text-sm text-foreground/80">
-                  <li>• Home: brand story + quick contact</li>
-                  <li>• About: cuisine + atmosphere</li>
-                  <li>• Menu: preview cards + official Facebook embed</li>
-                  <li>• Store news: Facebook timeline highlights</li>
-                  <li>• Contact: address, phone, email and enquiry form</li>
-                </ul>
 
-                <Separator className="my-6" />
-                <p className="text-xs text-muted-foreground">
-                  Tip: if you want fully automated extraction of every post/photo, we can add a backend with the
-                  Facebook/Meta APIs (requires app approval + tokens). This version stays fully static.
-                </p>
-              </Card>
             </div>
           </div>
         </div>
@@ -894,10 +875,10 @@ export default function Home({ targetSection }: HomeProps) {
           <div className="rounded-3xl border border-border/70 bg-card/60 p-8">
             <div className="flex flex-col gap-8 md:flex-row md:items-center md:justify-between">
               <div className="flex items-center gap-4">
-                <img src={monogram} alt="BG" className="h-12 w-12 rounded-full border border-border/60" />
+                <img src={monogram} alt="RD" className="h-12 w-12 rounded-full border border-border/60" />
                 <div>
-                  <p className="text-sm tracking-[0.18em] uppercase">Bistro gdanska</p>
-                  <p className="text-sm text-foreground/70">{fb.contact.address}</p>
+                  <p className="text-sm tracking-[0.18em] uppercase">Restauracja Dzikowisko</p>
+                  <p className="text-sm text-foreground/70">Aleksandra Fredry 1a, 85-057 Bydgoszcz, Poland</p>
                 </div>
               </div>
 
@@ -920,7 +901,7 @@ export default function Home({ targetSection }: HomeProps) {
             <Separator className="my-6" />
 
             <div className="flex flex-col gap-2 md:flex-row md:items-center md:justify-between text-xs text-foreground/60">
-              <p>© {new Date().getFullYear()} Bistro gdanska. All rights reserved.</p>
+              <p>© 2026 Restauracja Dzikowisko. All rights reserved.</p>
 
               <p className="text-foreground/45">
                 For technical support contact: {" "}
